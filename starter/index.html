@@ -13,33 +13,32 @@
             <div class="container">
                 <a class="navbar-brand fw-bold" href="#home"><span class="text-success">FitLife</span></a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
-                    arial-label="Mở menu">
+                    aria-label="Mở menu">
                 <span class="navbar-toggler-icon"></span>
                 </button>
-            </div>
-            <div class="collapse navbar-collapse" id="menu">
-                <ul class="navbar-nav mx-auto">
-                    <li class="navbar-item"><a class="nav-link active" href="#home">Trang chủ</a></li>
-                    <li class="navbar-item"><a class="nav-link active" href="#products">Gói tập</a></li>
-                    <li class="navbar-item"><a class="nav-link active" href="#contact">Liên hệ</a></li>
-                </ul>
-                <a class="btn btn-outline-secondary" href="#cart">Giỏ hàng</a>
-                <span class="badge badge-main" id="cartCount">0</span>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#home">Trang chủ</a></li>
+                        <li class="nav-item"><a class="nav-link " href="#catalog">Gói tập</a></li>
+                        <li class="nav-item"><a class="nav-link " href="#contact">Liên hệ</a></li>
+                    </ul>
+                    <a class="btn btn-cart" href="#cart">Giỏ hàng 
+                    <span class="badge badge-main rounded-circle" id="cartCount">0</span></a>
                 </div>
             </div>
         </nav>
     </header>
     <main>
-        <section id="hero" class="hero-banner d-flex align-items-center text-white text-center">
+        <section id="hero" class="hero-banner d-flex align-items-center text-white">
             <div class="container">
                 <h1 class="display-5 fw-bold">Nâng cao sức khỏe, sống năng động hơn</h1>
                 <p class="small">Gym - Yoga - PT cá nhân</p>
-                <a href="#catalog" class="btn btn-primary">Xem gói tập -> </a>
+                <a href="#catalog" class="btn btn-success">Xem gói tập -> </a>
             </div>
         </section>
         <section id="catalog">
-            <h2 class="text-center" fw-bold>Gói tập nổi bật</h2>
             <div class="container">
+            <h2 class="section-title text-center fw-bold">Gói tập nổi bật</h2>
                 <div class="row g-4">
                     <div class="col-md-4">
                         <div class="card">
@@ -54,10 +53,10 @@
                     </div>
                     <div class="col-md-4">
                         <div class="card">
-                            <img src="assets/images/item-02.jpg" class="card-img-top" alt="Gói YoGa Thư giãn">
+                            <img src="assets/images/item-02.jpg" class="card-img-top" alt="Gói Yoga Thư giãn">
                             <div class="card-body">
-                                <h5 class="card-title">Gói YoGa Thư giãn</h5>
-                                <p class="cart-text">Cân bằng cơ thể và giảm căng thẳng.</p>
+                                <h5 class="card-title">Gói Yoga Thư giãn</h5>
+                                <p class="card-text">Cân bằng cơ thể và giảm căng thẳng.</p>
                                 <p class="fw-bold">Giá: 799.000 đ</p>
                                 <button class="btn btn-main w-100 btn-add" data-id="2">+ Thêm vào giỏ</button>
                             </div>
@@ -68,7 +67,7 @@
                             <img src="assets/images/item-03.jpg" class="card-img-top" alt="Gói PT Cá nhân">
                             <div class="card-body">
                                 <h5 class="card-title">Gói PT Cá nhân</h5>
-                                <p class="cart-text">Huấn luyện 1:1 theo mục tiêu riêng</p>
+                                <p class="card-text">Huấn luyện 1:1 theo mục tiêu riêng</p>
                                 <p class="fw-bold">Giá: 1.990.000 đ</p>
                                 <button class="btn btn-main w-100 btn-add" data-id="3">+ Thêm vào giỏ</button>
                             </div>
@@ -94,6 +93,7 @@
                                             <th></th>
                                         </tr>
                                     </thead>
+                                    <tbody id="cartItems"></tbody>
                                 </table>
                             </div>
                             <div class="text-end fs-5">Tổng tiền: <strong id="cart-total">0đ</strong></div>
@@ -131,21 +131,21 @@
     </main>
     <footer id="contact">
         <div class="container">
-            <div class="row g-4">
-                <div class="col-md-6">
-                    <h5>FitLife</h5>
-                    <p class="small">Gym - Yoga - PT cá nhân</p>
-                </div>
-                <div class="col-md-6">
-                    <h5>Liên kết nhanh</h5>
-                    <p class="small">Trang chủ -  Gói tập - Liên hệ</p>
-                </div>
-                <div class="col-md-6">
-                    <h5>Thông tin liên hệ</h5>
-                    <p class="small">Hà Nội, Việt Nam</p>
-                </div>
-            </div>
-            <p class="text-center">@2026 FitLife - CSE122 - Đại học Thủy Lợi</p>
+            <div class="d-flex flex-column flex-md-row justify-content-between gap-3">
+    <div>
+        <h5>FitLife</h5>
+        <p>Gym - Yoga - PT cá nhân.</p>
+    </div>
+    <div>
+        <h5>Liên kết nhanh</h5>
+        <p>Trang chủ - Gói tập - Liên hệ</p>
+    </div>
+    <div>
+        <h5>Thông tin liên hệ</h5>
+        <p>Hà Nội, Việt Nam</p>
+    </div>
+</div>
+<p class="copyright text-center">@2026 FitLife · CSE122 - Đại học Thủy Lợi</p>
         </div>
     </footer>
     <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
