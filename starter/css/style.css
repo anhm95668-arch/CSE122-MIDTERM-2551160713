@@ -1,0 +1,40 @@
+/* Bài thi CSE122: viết CSS tại đây. */
+:root {
+    --green: #087a2f;
+    --green-dark: #05601f;
+    --footer: #063d2e;
+    --main:hsl(143, 62%, 31%);
+    --blue:#0d4e3d;
+    --text: #172333;
+    --muted: #5b6573;
+    --line: #dee2e6;
+}
+.hero-banner {
+    min-height: 450px;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("../assets/images/banner.jpg") center / cover no-repeat;
+}
+html { scroll-behavior: smooth;}
+
+.navbar .nav-link { color: var(--main); }
+.title-blue { color: var(--blue); font-weight: 700; }
+.badge-main { background: var(--main); }
+.btn-main, .btn-main:hover { background: var(--main); color: #fff; font-weight: 600; }
+.btn-main:hover { filter: brightness(0.9); }
+.nav-link.active { color: var(--main) !important; border-bottom: 3px solid var(--main); }
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 4px;
+  margin: 8px auto 24px;
+  background: var(--main);
+}
+.card-img-top { height: 210px; object-fit: cover; }
+.price { color: var(--main); font-size: 1.25rem; font-weight: 700; }
+.booking { background: #f8f1ea; }
+
+footer { background: var(--blue); color: #fff; }
+footer a { color: #fff; text-decoration: none; }
