@@ -77,57 +77,55 @@
             </div>
         </section>
         <section id="cart">
-            <div class="container">
-                <div class="row g-4">
-                    <div class="col-lg-8">
-                        <div class="card h-100 p-3">
-                            <h4 class="title-blue">Giỏ hàng của bạn</h4>
-                            <div class="table-responsive">
-                                <table class="table align-middle">
-                                    <thead class="table-light">
-                                        <tr>
-                                            <th>Gói tập</th>
-                                            <th>Đơn giá</th>
-                                            <th>Số tháng</th>
-                                            <th>Thành tiền</th>
-                                            <th></th>
-                                        </tr>
-                                    </thead>
-                                    <tbody id="cartItems"></tbody>
-                                </table>
-                            </div>
-                            <div class="text-end fs-5">Tổng tiền: <strong id="cart-total">0đ</strong></div>
-                                <button class="btn btn-success" id="clearCart">Xóa giỏ hàng</button>
-                                <a href="#checkout" class="btn btn-success">Thanh toán</a><br>
-                        </div>
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-8">
+                <div class="card h-100 p-3">
+                    <h4 class="title-blue">Giỏ hàng của bạn</h4>
+                    <div class="table-responsive">
+                        <table class="table align-middle">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Gói tập</th>
+                                    <th>Đơn giá</th>
+                                    <th>Số tháng</th>
+                                    <th>Thành tiền</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody id="cartItems"></tbody>
+                        </table>
+                    </div>
+                    <div class="text-end fs-5 mb-3">Tổng tiền: <strong id="cart-total">0đ</strong></div>
+                    <div class="d-flex justify-content-end gap-2">
+                        <button class="btn btn-success" id="clearCart">Xóa giỏ hàng</button>
+                        <a href="#checkout" class="btn btn-success">Thanh toán</a>
                     </div>
                 </div>
             </div>
-        </section>
-        <section id="checkout">
-            <div class="container">
-                <div class="col-lg-4">
-                        <div class="card h-100 mb-3">
-                            <h4 class="title-main">Thông tin đăng ký</h4>
-                            <form id="checkoutForm">
-                                <div class="mb-3">
-                                <label class="form-label" for="name">Họ và tên*</label>
-                                <input class="form-control mb-3" id="name" placeholder="Nhập họ và tên" required>
-                                </div>
-                                <div class="mb-3">
-                                <label class="form-label" for="email">Email*</label>
-                                <input class="form-control mb-3" id="email" placeholder="name@example.com" required>
-                                </div>
-                                <div class="mb-3">
-                                <label class="form-label" for="phone">Số điện thoại</label>
-                                <input class="form-control mb-3" id="phone" placeholder="Nhập 10 chữ số" required>
-                                </div>
-                                <button class="btn btn-main w-100" type="submit">Đăng ký</button>
-                            </form>
+            <div class="col-lg-4" id="checkout">
+                <div class="card h-100 p-3">
+                    <h4 class="title-main">Thông tin đăng ký</h4>
+                    <form id="checkoutForm">
+                        <div class="mb-3">
+                            <label class="form-label" for="name">Họ và tên*</label>
+                            <input class="form-control" id="name" placeholder="Nhập họ và tên" required>
                         </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="email">Email*</label>
+                            <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="phone">Số điện thoại*</label>
+                            <input type="tel" class="form-control" id="phone" placeholder="Nhập 10 chữ số" pattern="[0-9]{10}" required>
+                        </div>
+                        <button class="btn btn-main w-100" type="submit">Đăng ký</button>
+                    </form>
                 </div>
             </div>
-        </section>
+        </div>
+    </div>
+</section>
     </main>
     <footer id="contact">
         <div class="container">
